@@ -156,6 +156,23 @@
 }
   </script>
   <style>
+    @font-face {
+      font-family: 'Cormorant Fallback';
+      src: local('Georgia'), local('Times New Roman'), local('Liberation Serif');
+      size-adjust: 88%;
+      ascent-override: 104%;
+      descent-override: 32%;
+      line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: 'Inter Fallback';
+      src: local('Arial'), local('Helvetica Neue'), local('Liberation Sans');
+      size-adjust: 107%;
+      ascent-override: 90%;
+      descent-override: 22%;
+      line-gap-override: 0%;
+    }
+
     :root {
       --bg: #F7F5F0;
       --bg-warm: #EFECE5;
@@ -179,7 +196,7 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; scroll-padding-top: 84px; }
     body {
-      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: 'Inter', 'Inter Fallback', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--bg);
       color: var(--ink);
       line-height: 1.7;
@@ -189,7 +206,7 @@
     }
 
     h1, h2, h3 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-family: 'Cormorant Garamond', 'Cormorant Fallback', Georgia, serif;
       font-weight: 600;
       line-height: 1.1;
       letter-spacing: -0.012em;
@@ -245,7 +262,7 @@
       gap: 20px;
     }
     .logo {
-      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-family: 'Cormorant Garamond', 'Cormorant Fallback', Georgia, serif;
       font-size: 1.5rem;
       font-weight: 600;
       text-decoration: none;
@@ -352,7 +369,7 @@
       display: grid;
       grid-template-columns: 1.25fr 1fr;
       gap: 56px;
-      align-items: center;
+      align-items: start;
     }
     .hero h1 em {
       color: var(--accent-dark);
@@ -418,7 +435,7 @@
       border: 1px solid var(--line);
       border-radius: var(--radius);
       padding: 26px 26px 24px;
-      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-family: 'Cormorant Garamond', 'Cormorant Fallback', Georgia, serif;
       font-size: 1.52rem;
       line-height: 1.25;
       font-style: italic;
@@ -462,7 +479,7 @@
       line-height: 1.2;
     }
     .card .n {
-      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-family: 'Cormorant Garamond', 'Cormorant Fallback', Georgia, serif;
       font-size: 1.2rem;
       color: var(--accent-dark);
       margin-bottom: 8px;
@@ -489,7 +506,7 @@
     .story .photo img { aspect-ratio: 1/1; }
     .story p + p { margin-top: 1em; }
     .quote {
-      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-family: 'Cormorant Garamond', 'Cormorant Fallback', Georgia, serif;
       font-size: 1.8rem;
       line-height: 1.28;
       font-style: italic;
@@ -509,7 +526,7 @@
     }
     .proof b {
       display: block;
-      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-family: 'Cormorant Garamond', 'Cormorant Fallback', Georgia, serif;
       font-size: 3.1rem;
       color: #E4B4B5;
       line-height: 1;
@@ -536,7 +553,7 @@
     }
     .step::before {
       content: counter(s);
-      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-family: 'Cormorant Garamond', 'Cormorant Fallback', Georgia, serif;
       font-size: 3.6rem;
       color: var(--rose);
       -webkit-text-stroke: 1.2px var(--accent);
@@ -646,7 +663,7 @@
       color: var(--muted);
     }
     .rating b {
-      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-family: 'Cormorant Garamond', 'Cormorant Fallback', Georgia, serif;
       font-size: 2.85rem;
       color: var(--accent-dark);
       line-height: 1;
@@ -773,7 +790,7 @@
       .nav-links { display: none; }
       .menu-btn { display: inline-flex; }
       .hero-grid, .story, .two, .cols { grid-template-columns: 1fr; gap: 34px; }
-      .hero .photo { max-width: 420px; }
+      .hero .photo { max-width: 420px; aspect-ratio: 1 / 1; }
       .mbar {
         display: block;
         position: fixed;
@@ -850,7 +867,7 @@
       grid-column: 1 / -1;
     }
     .request-num {
-      font-family: "Cormorant Garamond", Georgia, serif;
+      font-family: "Cormorant Garamond", "Cormorant Fallback", Georgia, serif;
       font-size: 1.55rem;
       font-weight: 600;
       line-height: 1;
@@ -873,7 +890,7 @@
       border-left: 3px solid var(--accent);
       background: rgba(232, 237, 233, 0.78);
       border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-      font-family: "Cormorant Garamond", Georgia, serif;
+      font-family: "Cormorant Garamond", "Cormorant Fallback", Georgia, serif;
       font-style: italic;
       font-size: 1.32rem;
       line-height: 1.45;
@@ -893,7 +910,7 @@
       padding: 20px;
     }
     .value-card h3 {
-      font-family: "Cormorant Garamond", Georgia, serif;
+      font-family: "Cormorant Garamond", "Cormorant Fallback", Georgia, serif;
       font-size: 1.4rem;
       font-weight: 600;
       color: var(--forest);
@@ -918,7 +935,7 @@
       padding: 22px;
     }
     .trust-card h3 {
-      font-family: "Cormorant Garamond", Georgia, serif;
+      font-family: "Cormorant Garamond", "Cormorant Fallback", Georgia, serif;
       font-size: 1.38rem;
       font-weight: 600;
       color: #F7F5F0;
@@ -990,7 +1007,7 @@
       margin-bottom: 14px;
     }
     .step-card h3 {
-      font-family: "Cormorant Garamond", Georgia, serif;
+      font-family: "Cormorant Garamond", "Cormorant Fallback", Georgia, serif;
       font-size: 1.5rem;
       font-weight: 600;
       color: var(--forest-deep);
@@ -1034,7 +1051,7 @@
       color: #E4B4B5;
     }
     .price-value {
-      font-family: "Cormorant Garamond", Georgia, serif;
+      font-family: "Cormorant Garamond", "Cormorant Fallback", Georgia, serif;
       font-size: clamp(2.4rem, 5vw, 3.2rem);
       font-weight: 600;
       line-height: 1.05;
@@ -1049,7 +1066,7 @@
       color: #E8EDE9;
     }
     .price-card h3 {
-      font-family: "Cormorant Garamond", Georgia, serif;
+      font-family: "Cormorant Garamond", "Cormorant Fallback", Georgia, serif;
       font-size: 1.7rem;
       font-weight: 600;
       color: var(--forest-deep);
@@ -1061,7 +1078,7 @@
       color: var(--muted);
     }
     .sub-heading {
-      font-family: "Cormorant Garamond", Georgia, serif;
+      font-family: "Cormorant Garamond", "Cormorant Fallback", Georgia, serif;
       font-size: clamp(1.5rem, 2.8vw, 1.95rem);
       font-weight: 600;
       color: #F7F5F0;
